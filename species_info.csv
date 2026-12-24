@@ -1,0 +1,7 @@
+species,call_description,habitat,active_time,similar_sounds,type
+cow,low moan,"farmland, pasture",daytime,sheep,domestic
+crow,harsh caw,"open woodland, villages",daytime,rooster,wild
+frog,repeated croak,"wetlands, ponds","night, after rain",insects,wild
+hen,clucking,farmyards,daytime,rooster,domestic
+rooster,crowing call,farmyards,dawn,crow,domestic
+sheep,bleat,"pasture, hills",daytime,cow,domestic

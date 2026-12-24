@@ -1,0 +1,8 @@
+metric,value
+Known-species accuracy,0.717
+Macro F1 (closed set),0.803
+Unknown recall (held-out species),0.525
+Known false-reject rate,0.133
+Open-set AUROC,0.846
+Noise detection accuracy,0.944
+Confidence threshold,0.603
